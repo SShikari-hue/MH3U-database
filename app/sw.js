@@ -1,5 +1,5 @@
 // Cache-first service worker: after the first visit the app works with no connection.
-const CACHE = 'mh3u-db-c1bc185242';
+const CACHE = 'mh3u-db-63b3a55c53';
 const FILES = ["./","./index.html","./style.css","./setsearch.js","./app.js","./charms3u.js","./data.js","./icon.svg","./manifest.webmanifest","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-192.png","./icons/maskable-512.png"];
 // cache: 'reload' skips the browser's HTTP cache (GitHub Pages lets it keep files 10 minutes), so a new version never
 // stores the previous app.js or data.js

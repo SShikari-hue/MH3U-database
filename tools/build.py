@@ -342,7 +342,8 @@ print('app/data.js', len(js) // 1024, 'KiB:', len(weapons), 'weapons,', len(armo
 import hashlib
 APP = os.path.join(ROOT, 'app')
 h = hashlib.sha1()
-for f in ('index.html', 'style.css', 'setsearch.js', 'app.js', 'charms3u.js', 'data.js'):
+for f in ('index.html', 'style.css', 'setsearch.js', 'app.js', 'charms3u.js', 'data.js', 'icon.svg', 'manifest.webmanifest',
+          *('icons/' + x for x in sorted(os.listdir(os.path.join(APP, 'icons'))))):
     h.update(open(os.path.join(APP, f), 'rb').read())
 sw = os.path.join(APP, 'sw.js')
 src = open(sw).read()
